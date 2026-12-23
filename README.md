@@ -1,10 +1,10 @@
-# ai-shared-learning-toolkit
+# ai-shared-study-toolkit
 
 학습과 블로그 글쓰기에 쓰는 Claude Code 스킬 모음. 저장소에 `.claude` 서브모듈로 붙여 쓴다.
 개발용 스킬은 [ai-shared-dev-toolkit](https://github.com/SeonminKim1/ai-shared-dev-toolkit)에 있다.
 
 ```sh
-git submodule add https://github.com/SeonminKim1/ai-shared-learning-toolkit.git .claude
+git submodule add https://github.com/SeonminKim1/ai-shared-study-toolkit.git .claude
 ```
 
 | 명령 | 하는 일 |
@@ -21,7 +21,7 @@ Claude를 켤 때 자동으로 갱신하려면 [hooks/README.md](hooks/README.md
 ## 개발 툴킷에서 옮기기
 `.claude`가 ai-shared-dev-toolkit을 가리키는 저장소는 주소만 바꾼다.
 ```sh
-git submodule set-url .claude https://github.com/SeonminKim1/ai-shared-learning-toolkit.git
+git submodule set-url .claude https://github.com/SeonminKim1/ai-shared-study-toolkit.git
 git submodule update --init --remote .claude
 git add .gitmodules .claude
 ```

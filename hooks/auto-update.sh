@@ -21,5 +21,5 @@ if [[ $(git -C "$D" symbolic-ref -q --short HEAD) == main ]]; then
 else
   git -C "$D" checkout -q --detach origin/main  # 다른 브랜치에 있어도 브랜치 자체는 그대로 남음
 fi 2>/dev/null || exit 0
-echo "ai-shared-learning-toolkit(.claude) 업데이트됨: $OLD → $NEW"
+echo "ai-shared-study-toolkit(.claude) 업데이트됨: $OLD → $NEW"
 git -C "$D" log --oneline --no-merges "$OLD..$NEW" | head -5
