@@ -35,7 +35,7 @@ hooks:
 topics/<slug>/01.md, 02.md, *.pdf  ← 소재 (topics/<slug>.md 단일 파일도 가능)
 topics/<slug>/_digest.md           ← PDF 핵심 정리 (Claude가 작성)
 posts/<slug>/post.html             ← 본문 HTML
-posts/<slug>/preview.html          ← 미리보기 + 복사 버튼 (preview.sh가 생성, 직접 수정 X)
+posts/<slug>/preview.html          ← 미리보기 + 복사 버튼 + 이미지별 복사 버튼 (preview.sh가 생성, 직접 수정 X)
 posts/<slug>/meta.md               ← 제목, 카테고리, 태그, 이미지/TODO 체크리스트
 archive/<slug>/topic/, post/       ← 끝난 글 (소재와 결과물을 글 하나 폴더에 함께 보관)
 ```
@@ -125,6 +125,7 @@ archive/<slug>/topic/, post/       ← 끝난 글 (소재와 결과물을 글 �
 
 ## HTML 서식 (티스토리 기본모드 붙여넣기)
 post.html은 **본문 조각만** (`<html>/<head>/<body>` 없이). 복사 버튼이 rich text로 복사하고 사용자가 기본모드에 Cmd+V 한다. 깨지는 요소를 사용자가 알려주면 이 섹션에 대체 방법을 기록한다.
+- 이미지: `복사` 버튼은 글만 복사한다. 본문의 `[이미지: 파일명 / 캡션]`과 같은 이름의 파일이 `posts/<slug>/`에 있으면 미리보기 위쪽에 이미지별 복사 버튼이 생기고, 한 장씩 눌러 넣을 자리에 Cmd+V 한다. 본문에 이미지를 심어 한꺼번에 복사하는 방식은 붙여넣기가 느리고 이미지가 함께 올라가지 않아 쓰지 않는다 (26.12.30 확인). 이미지를 새로 만들거나 바꾸면 미리보기를 다시 만든다.
 - 확인됨 (26.10.29): 기본모드 붙여넣기 시 h2 인라인 스타일이 제거되지만 **그대로 쓴다** (사용자가 에디터에서 처리, 따로 안내 X). `copy.sh --html`은 요청 시에만.
 
 정확히 아래 스니펫을 쓴다:
