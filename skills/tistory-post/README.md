@@ -24,7 +24,7 @@ SKILL.md       지침 + frontmatter에 훅 등록
 hooks/         하네스가 실행 (직접 실행 X)
   on-post-edit.sh
 scripts/       Claude(또는 사람)가 실행하는 도구
-  preview.sh   post.html → preview.html (복사 버튼)
+  preview.sh   post.html → preview.html (글 복사 버튼, 이미지별 복사 버튼)
   copy.sh      클립보드 복사 ("복사해줘" 할 때만)
   render-image.sh  흐름도 SVG → PNG (macOS, Chrome 헤드리스 + sips)
 types/ templates/ samples/ reference/   유형별 지침·HTML 뼈대·예시 글 (reference/diagram.md: 이미지 스타일)
