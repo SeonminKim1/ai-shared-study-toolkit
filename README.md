@@ -10,6 +10,7 @@ git submodule add https://github.com/SeonminKim1/ai-shared-study-toolkit.git .cl
 | 명령 | 하는 일 |
 |---|---|
 | `/learning-examples <라이브러리>` | 라이브러리 학습용 예제(`ex1.*`, `ex2.*` …)를 계획하고 단계별로 작성 |
+| `/interview-note [재료]` | 면접 질문·이력서·공부한 주제를 기술면접 카드 노트로 정리 (개인용). [사용법](skills/interview-note/README.md) |
 | `/tistory-post <slug>` | 소재(.md/PDF)로 티스토리 붙여넣기용 글 생성 (개인용, macOS). [사용법](skills/tistory-post/README.md) |
 
 ## 업데이트
